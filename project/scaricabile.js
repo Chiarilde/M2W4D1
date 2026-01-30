@@ -50,6 +50,14 @@ button.addEventListener("click", function () {
         .getElementById("locationInput")
         .value.toLowerCase();
 
+    if (parolaChiaveTitle === "") {
+        parolaChiaveTitle = null;
+    }
+
+    if (parolaChiaveLocation === "") {
+        parolaChiaveLocation = null;
+    }
+
     JobSearch(parolaChiaveTitle, parolaChiaveLocation);
 
     // titleInput.value = "";
@@ -61,10 +69,8 @@ function JobSearch(parolaChiaveTitle, parolaChiaveLocation) {
     let result = [];
     for (let job of jobs) {
         if (
-            job.title.toLowerCase().includes(parolaChiaveTitle.toLowerCase()) &&
-            job.location
-                .toLowerCase()
-                .includes(parolaChiaveLocation.toLowerCase())
+            job.title.toLowerCase().includes(parolaChiaveTitle) &&
+            job.location.toLowerCase().includes(parolaChiaveLocation)
         ) {
             result.push(job);
         }
