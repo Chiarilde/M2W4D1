@@ -24,22 +24,41 @@
         <title>Violet Job App</title>
     </head>
     <body>
-        <div id="container" class="container">
-            <h1>Violet Job App</h1>
-            <div class="form">
-                <div class="first_input">
-                    <label for="titleInput">Job Position:</label>
-                    <input type="text" id="titleInput" />
+        <div class="wrapper">
+            <div class="navbar">
+                <div class="logoname">
+                    <img src="../images/logo.png" alt="logo" width="80px" />
+                    <h1>Violet Job Search</h1>
                 </div>
-                <div class="second_input">
-                    <label for="locationInput">Job Location:</label>
-                    <input type="text" id="locationInput" />
+
+                <div class="profiloUtente">
+                    <img
+                        src="../images/profilo.jpeg"
+                        alt="profilo"
+                        width="45px"
+                        style="border-radius: 50%"
+                    />
                 </div>
-                <button type="submit" id="cerca">Cerca</button>
             </div>
-            <p id="output" class="displays"></p>
-            <p id="count" class="displays"></p>
+            <div id="container" class="container">
+                <h2>Search for a Job</h2>
+                <div class="form">
+                    <div class="first_input">
+                        <label for="titleInput">Job Position:</label>
+                        <input type="text" id="titleInput" />
+                    </div>
+                    <div class="second_input">
+                        <label for="locationInput">Job Location:</label>
+                        <input type="text" id="locationInput" />
+                    </div>
+                    <button type="submit" id="cerca">Cerca</button>
+                </div>
+
+                <p id="output" class="displays"></p>
+                <p id="count" class="displays"></p>
+            </div>
         </div>
+
         <script src="./scaricabile.js"></script>
     </body>
 </html>

@@ -1,10 +1,5 @@
-html,
 body {
-    height: 100vh;
     margin: 0;
-}
-
-body {
     background: linear-gradient(
         180deg,
         #f6f7ff 0%,
@@ -19,15 +14,43 @@ body {
 }
 h1 {
     font-family: "Funnel Sans";
+    font-size: 25px;
+    margin: 0;
+}
+h2 {
+    font-family: "Funnel Sans";
     text-align: center;
 }
+.wrapper {
+    height: 100vh;
+    width: 100%;
+    margin: 2%;
+}
+.navbar {
+    background: linear-gradient(
+        270deg,
+        #f6f7ff 0%,
+        #e8e7ff 40%,
+        #c9c6ff 75%,
+        #a9a5ff 100%
+    );
+    border-radius: 10px;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+}
+.logoname {
+    display: flex;
+    align-items: center;
+}
 .container {
-    justify-content: center;
+    margin: 5% auto;
     border-radius: 16px;
     padding: 24px;
     background: linear-gradient(0deg, #fff 0%, #dcd9ff 100%);
-    width: 300px;
-    max-height: 220px;
+    width: 350px;
+    max-height: 250px;
     overflow: hidden;
     transition: max-height 0.4s ease;
     box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
@@ -35,7 +58,11 @@ h1 {
 .container.visible {
     max-height: 400px;
 }
-
+.profiloUtente {
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+}
 .form {
     display: flex;
     flex-direction: column;
@@ -92,6 +119,7 @@ h1 {
 .visible {
     display: block;
 }
+
 p {
     font-family: "Funnel Sans";
     margin: 10px;
